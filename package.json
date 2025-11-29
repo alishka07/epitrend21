@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://github.com/alishka07/virtrend_kassy",
+  "homepage": "https://alishka07.github.io/epitrend21",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
