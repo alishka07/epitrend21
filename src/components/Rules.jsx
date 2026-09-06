@@ -37,11 +37,11 @@ export default function Rules() {
                 {rules.map((f, i) => (
                     <div key={i} className="rule-card">
                         <h3>{i}. {f.title}</h3>
-                        {f.list.map((r, i) => (
-                            <ul>
-                                <li key={i}>{r}</li>
-                            </ul>
-                        ))}
+                        <ul>
+                            {f.list.map((r, j) => (
+                                <li key={j}>{r}</li>
+                            ))}
+                        </ul>
                     </div>
                     ))}
             </div>
